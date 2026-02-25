@@ -1,9 +1,9 @@
 ---
-title: Architecture
+Architecture
 description: System architecture, component interactions, and data flows in NITA
 ---
 
-# :material-sitemap: System Architecture
+# System Architecture
 
 This page provides a comprehensive view of how NITA is designed, how its components interact, and how data flows through the platform during build and test operations.
 

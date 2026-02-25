@@ -1,1 +1,1 @@
-copyright: Copyright &copy; 2025 Juniper Networks, Inc.
+copyright: Copyright &copy; 2025 Juniper Networks, Inc.                                       NITA — Network Implementation & Test Automation

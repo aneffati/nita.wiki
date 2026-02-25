@@ -1,0 +1,20 @@
+  - Home:
+      - Overview: index.md
+      - Architecture: architecture.md
+      - Components: components.md
+  - Getting Started:
+      - Installation: installation.md
+      - Configuration: configuration.md
+      - Deployment: deployment.md
+  - User Guide:
+      - CLI Reference: cli-reference.md
+      - Projects & Workflows: projects.md
+      - Example Projects: examples.md
+  - Operations:
+      - Kubernetes: kubernetes.md
+      - Containers: containers.md
+      - Certificates: certificates.md
+  - Reference:
+      - API Reference: api.md
+      - Troubleshooting: troubleshooting.md
+      - Contributing: contributing.md

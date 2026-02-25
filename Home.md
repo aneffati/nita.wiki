@@ -1,9 +1,9 @@
 ---
-title: NITA — Network Implementation & Test Automation
+Network Implementation & Test Automation
 description: The open-source platform for automating the building and testing of complex networks
 ---
 
-# :material-network-outline: NITA — Network Implementation & Test Automation
+# NITA — Network Implementation & Test Automation
 
 > **Version 23.12** · Open Source · MIT License · By [Juniper Networks](https://github.com/Juniper/nita)
 

@@ -13,10 +13,10 @@ description: The open-source platform for automating the building and testing of
 
 **NITA** (Network Implementation and Test Automation) is an open-source platform purpose-built for **automating the deployment and testing of complex networks**. Originally developed by the Professional Services team at Juniper Networks in 2015, NITA has evolved into a battle-tested toolbox that enables network engineers to:
 
-- :material-cog-sync: **Automate configuration deployment** across multi-vendor network fabrics
-- :material-test-tube: **Execute automated tests** to validate network state and correctness
-- :material-layers-triple: **Orchestrate complex workflows** spanning build, test, and Day-2 operations
-- :material-docker: **Leverage containerized tools** for portable, reproducible automation
+- **Automate configuration deployment** across multi-vendor network fabrics
+- **Execute automated tests** to validate network state and correctness
+- **Orchestrate complex workflows** spanning build, test, and Day-2 operations
+- **Leverage containerized tools** for portable, reproducible automation
 
 NITA is **vendor-neutral** and can be used to build and test networks from any vendor in the market.
 
@@ -28,13 +28,13 @@ NITA brings together best-in-class automation tools into a single, cohesive plat
 
 | Technology | Role in NITA |
 |---|---|
-| :material-ansible: **Ansible** | Configuration change management & device provisioning |
-| :material-pipe: **Jenkins** | Automation engine, job orchestration & pipeline control |
-| :material-robot: **Robot Framework** | Automated network testing & validation |
-| :material-kubernetes: **Kubernetes** | Container orchestration & platform infrastructure |
-| :material-database: **MariaDB** | Persistent data storage for projects & networks |
-| :material-web: **NITA Webapp** | Web UI for managing network types, networks & actions |
-| :material-shield-lock: **Nginx** | Reverse proxy with TLS termination |
+| **Ansible** | Configuration change management & device provisioning |
+| **Jenkins** | Automation engine, job orchestration & pipeline control |
+| **Robot Framework** | Automated network testing & validation |
+| **Kubernetes** | Container orchestration & platform infrastructure |
+| **MariaDB** | Persistent data storage for projects & networks |
+| **NITA Webapp** | Web UI for managing network types, networks & actions |
+| **Nginx** | Reverse proxy with TLS termination |
 
 ---
 
@@ -99,11 +99,11 @@ NITA ships with ready-to-use example projects to get you started:
 
 <div class="grid cards" markdown>
 
-- :material-download: **[Installation Guide](installation.md)** — Get NITA up and running in minutes
-- :material-console: **[CLI Reference](cli-reference.md)** — Master the `nita-cmd` command line
-- :material-cogs: **[Architecture](architecture.md)** — Deep dive into system design
-- :material-test-tube: **[Example Projects](examples.md)** — Learn by doing with real-world examples
-- :material-lifebuoy: **[Troubleshooting](troubleshooting.md)** — Fix common issues fast
+- **[Installation Guide](installation.md)** — Get NITA up and running in minutes
+- **[CLI Reference](cli-reference.md)** — Master the `nita-cmd` command line
+- **[Architecture](architecture.md)** — Deep dive into system design
+- **[Example Projects](examples.md)** — Learn by doing with real-world examples
+- **[Troubleshooting](troubleshooting.md)** — Fix common issues fast
 
 </div>
 
@@ -123,10 +123,10 @@ NITA ships with ready-to-use example projects to get you started:
 
 ## Community & Support
 
-- :material-github: [GitHub Repository](https://github.com/Juniper/nita)
-- :material-youtube: [NITA Introduction Video](https://www.youtube.com/watch?v=6edtVe8Ueis)
-- :material-school: [Juniper Automation Training](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=10840)
-- :material-file-document: [Contributing Guide](contributing.md)
+- [GitHub Repository](https://github.com/Juniper/nita)
+- [NITA Introduction Video](https://www.youtube.com/watch?v=6edtVe8Ueis)
+- [Juniper Automation Training](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=10840)
+- [Contributing Guide](contributing.md)
 
 ---
 
